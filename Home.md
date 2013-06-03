@@ -4,7 +4,7 @@
 
 ## サポートするブラウザおよびOS
 完全にサポート
-* IE9以降, Chrome最新版, FireFox最新版, iPhoneおやびAndroidの標準ブラウザ
+* IE9以降, Chrome最新版, FireFox最新版, iPhoneおよびAndroidの標準ブラウザ
 
 一部の機能のみサポート
 * IE8以前, フィーチャーフォン搭載ブラウザ
