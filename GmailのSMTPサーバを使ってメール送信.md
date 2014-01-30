@@ -21,7 +21,7 @@ msmtpはEPELリポジトリにあるのでまずはEPELの設定をしておく�
 
 sendmailはあまり使い勝手が良くないのでmailxコマンド経由で送るのが便利だが，
 少なくともWEBKEEPERSのCentOSではHeirloom mailxがデフォルトでインストールされていて，なおかつ
-/bin/mailは/bin/mailxへのシンボリックリンクになっているのでmailxをインストールする必要はない．
+ `/bin/mail` は `/bin/mailx` へのシンボリックリンクになっているのでmailxをインストールする必要はない．
 
 # ユーザ設定
 msmtpパッケージの中には設定ファイルの例が載っているのでコピーしてきて適当に編集する．
@@ -55,7 +55,7 @@ msmtpパッケージの中には設定ファイルの例が載っているので
     echo 'this is a test' | mail -v -s 'test mail' 'hogefuga@gmail.com'
 
 # Gmailを使う上での注意
-GmailはGeoIPとかを使ってIPからこちらの居場所を付きとめて，普段使っている場所と違うところから送信しようとした場合エラーを出す．
+GmailはGeoIPとかを使ってIPからこちらの居場所を判断し，普段使っている場所とあまりにも違うところから送信しようとした場合エラーを出す．
 
 それを防ぐには https://security.google.com/settings/security/activity
 にアクセスして送信しようとしているサーバのIPを承認すれば良い
