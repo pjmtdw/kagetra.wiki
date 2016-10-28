@@ -32,4 +32,4 @@
   - 積極的にGitHubのWikiを活用する
   - 少しでも使い辛い部分があったり要望やバグを見つけたらGitHubのissueに登録する
 
-※2 とか言いつつ採用したCoffeeScriptもBackbone.jsもオワコンになってしまったのでそろそろフロントエンド部分は全部書き直したい
+※2 とか言いつつ採用したCoffeeScriptもBackbone.jsもRequireJSもオワコンになってしまったのでそろそろフロントエンド部分は全部書き直したい
