@@ -8,9 +8,9 @@ JavaScriptに足りない部分を補うために作られたCoffeeScriptはES20
 
 Backboneの方はAngularやReactのような仮想DOMやそれに類するモノを使うライブラリによって「jQuery使って直接DOMいじるのってダサいよね」という文化が根付きつつある．
 
-このCoffeeScriptもBackboneも同じ作者によって作られており，この人Underscoreというライブラリも作っているがそれもLodashに人気を取られている．そのせいでやる気を無くしたのかどうかは分からないがこれらのプロジェクトは開発が停滞しているように見える．まあActiveに開発されてないというのは裏を返せば安定しているという意味なのでバグや脆弱性が放置されてない限りは問題ないのだけれども．
+このCoffeeScriptもBackboneも同じ作者によって作られており，この人はUnderscoreというライブラリも作っているがそれもLodashに人気を取られている．そのせいでやる気を無くしたのかどうかは分からないがこれらのプロジェクトは開発が停滞しているように見える．まあActiveに開発されてないというのは裏を返せば安定しているという意味なのでバグや脆弱性が放置されてない限りは問題ないのだけれども．
 
-jQueryもブラウザが進化し必要な機能を整えてくれているため，DOMをいじる機能はほとんどjQueryなしでもできるし，Ajax機能もsuperagentみたいなそれに特化したライブラリの方が人気を集めている．
+jQueryもブラウザが進化し必要な機能を整えてくれているため，DOMをいじる機能はほとんどjQueryなしでもできるし[ [1] ](http://youmightnotneedjquery.com/)，Ajax機能もsuperagentみたいなそれに特化したライブラリの方が人気を集めている．
 
 という訳なのでこういうオワコンと分かっているライブラリを使って開発を続けるのは精神的にすごくキツいので，モダンなライブラリに移行する．
 
@@ -50,5 +50,5 @@ CSSフレームワークは山ほどあり，一番無難なのがBootstrapだ�
 
 # 移行時期
 
-PureScriptがまだ安定していないのとIE9が一応Windows Vistaではサポート対象内なのでそのVistaのサポートが切れる2017/04/11以降にする．
+PureScriptがまだ安定していないのとIE9が一応Windows Vistaではサポート対象内なのでそのVistaのサポートが切れる2017/04/11以降にする [ [2] ](https://www.microsoft.com/ja-jp/windows/lifecycle/iesupport/) [ [3] ](https://support.microsoft.com/ja-jp/help/13853/windows-lifecycle-fact-sheet)．
 実際は2017年末か2018年初あたりを目標に移行したい
