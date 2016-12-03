@@ -17,7 +17,7 @@ jQueryもブラウザが進化し必要な機能を整えてくれているた�
 # 代替の検討
 2016年末現在BackboneやCoffeeScriptの代替として現状一番無難なのは
 
-ウェブフレームワーク
+MV*
 * AngularJS
 * ReactJS + Redux
 
