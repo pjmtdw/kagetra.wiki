@@ -37,12 +37,12 @@ Facebook擁するReactとGoogle擁するAngularJSが簡単にオワコンにな�
 
 さて代替として僕が良さそうなのかなと思ったのは下記の組み合わせである．
 
-* CycleJS + TypeScript
+* Cycle.js + TypeScript
 * Elm
 * PureScript + Halogen
 
-CycleJSはReactive Programmingの概念を取り入れたライブラリで現在JavaScriptからTypeScriptに書き換えてる最中．ElmやPureScriptはHaskellっぽいけどElmはHaskell互換性よりWeb開発に便利なライブラリを目指しておりPureScriptの方がHaskell互換を目的としている．
-どれを選ぶかは実際に使ってみて検討したい．
+Cycle.jsはReactive Programmingの概念を取り入れたライブラリ．ライブラリ自身もTypeScriptで書かれている（書き換えてる途中なので100%ではない）のでTypeScriptとの親和性は良い．ElmやPureScriptはHaskellっぽいけどElmはHaskell互換性よりWeb開発に便利なライブラリを目指しておりPureScriptの方がHaskell互換を目的としている．
+どれを選ぶかは実際に使ってみて検討したい．僕以外の人も一緒に開発することを視野に入れるなら Cycle.js + TypeScriptが一番確実だろう．
 
 # CSSフレームワーク
 CSSフレームワークは山ほどあり，一番無難なのがBootstrapだけど無難はイヤという理由で他のを探す．
