@@ -21,7 +21,7 @@ MV*
 * AngularJS
 * ReactJS + Redux
 
-言語
+ブラウザで動く言語
 * ES2015(ES6)
 * TypeScript
 
