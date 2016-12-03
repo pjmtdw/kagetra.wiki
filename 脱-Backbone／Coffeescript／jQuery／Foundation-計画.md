@@ -18,8 +18,8 @@ jQueryもブラウザが進化し必要な機能を整えてくれているた�
 2016年末現在BackboneやCoffeeScriptの代替として現状一番無難なのは
 
 MV*
-* AngularJS
-* ReactJS + Redux
+* Angular
+* React + Redux
 
 ブラウザで動く言語
 * ES2015(ES6)
@@ -29,7 +29,7 @@ MV*
 もちろんマイナーなライブラリはユーザが少なく，オワコンになるまでの期間も短くなる可能性は高いのだろうが，
 BackboneとCoffeeScriptがわずか3年でオワコンになったのを見るとこの2つも例外でない気もするので，自分が今一番使いたいと思ったフィーリングが重要である．
 
-Facebook擁するReactとGoogle擁するAngularJSが簡単にオワコンになることはない気もするが，実際はAngularJSもバージョン1から2に大幅に中身が変わったりするので油断はできない．あとFluxの実装もReduxが一番人気ってだけで決定版でもないような気がする．
+Facebook擁するReactとGoogle擁するAngularが簡単にオワコンになることはない気もするが，実際はAngularもバージョン1から2に大幅に中身が変わったりするので油断はできない．あとFluxの実装もReduxが一番人気ってだけで決定版でもないような気がする．
 
 さすがに言語仕様であるES2015が大幅な変更を加えられたり多数の記法がDeprecatedになることはそんなにすぐには訪れない気もするけど，別のイカした言語をやっぱ使いたいというのは技術者のサガである．TypeScriptは堅実ではあるがそこまで魅力的な言語ではないので可能であれば他のを探したい．
 
@@ -41,8 +41,8 @@ Facebook擁するReactとGoogle擁するAngularJSが簡単にオワコンにな�
 * Elm
 * PureScript + Halogen
 
-Cycle.jsはReactive Programmingの概念を取り入れたライブラリ．ライブラリ自身もTypeScriptで書かれている（書き換えてる途中なので100%ではない）のでTypeScriptとの親和性は良い．ElmやPureScriptはHaskellっぽいけどElmはHaskell互換性よりWeb開発に便利なライブラリを目指しておりPureScriptの方がHaskell互換を目的としている．
-どれを選ぶかは実際に使ってみて検討したい．僕以外の人も一緒に開発することを視野に入れるなら Cycle.js + TypeScriptが一番確実だろう．
+Cycle.jsはReactive Programmingの概念を取り入れたライブラリ．ライブラリ自身もTypeScriptで書かれている（書き換えてる途中なので100%ではない）のでTypeScriptとの親和性は良い．ElmやPureScriptはHaskellっぽいけどElmはHaskell互換性よりWeb開発に便利なライブラリを目指しておりPureScriptの方がHaskell互換を目的としている．世の中にはHaskellっぽい記法が好きではない人も多いらしいので，僕以外の人も一緒に開発することを視野に入れるなら Cycle.js + TypeScriptが一番確実だろう．
+どれを使うかは実際に使ってみて判断したい．
 
 # CSSフレームワーク
 CSSフレームワークは山ほどあり，一番無難なのがBootstrapだけど無難はイヤという理由で他のを探す．
